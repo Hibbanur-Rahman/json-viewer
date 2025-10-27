@@ -1,0 +1,16 @@
+{
+  "name": "json-viewer",
+  "version": "1.0.0",
+  "description": "JSON Tree Visualizer an interactive JSON Tree Visualizer web application that allows users to visualize JSON data as a hierarchical tree structure with search and highlighting functionality.",
+  "keywords": [
+    "Json-Viewer",
+    "Hibbanur-Rahman"
+  ],
+  "license": "ISC",
+  "author": "Hibbanur-Rahman",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
